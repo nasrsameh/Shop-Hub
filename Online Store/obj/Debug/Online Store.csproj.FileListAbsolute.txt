@@ -1,0 +1,30 @@
+D:\my work\programig\C#\18\Online Store\bin\Debug\Online Store.exe.config
+D:\my work\programig\C#\18\Online Store\bin\Debug\Online Store.exe
+D:\my work\programig\C#\18\Online Store\bin\Debug\Online Store.pdb
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online Store.csproj.AssemblyReference.cache
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online_Store.Form1.resources
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online_Store.Properties.Resources.resources
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online Store.csproj.GenerateResource.cache
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online Store.csproj.CoreCompileInputs.cache
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online Store.exe
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online Store.pdb
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online_Store.Form3.resources
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online_Store.Form4.resources
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online_Store.Form5.resources
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online_Store.AddProduct.resources
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online_Store.Form_Seller.resources
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online_Store.AddCoupon.resources
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online_Store.OrderSold.resources
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online_Store.Edit_Product.resources
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online_Store.ProductDetails.resources
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online_Store.Buyer_Information.resources
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online_Store.BeforeOrder.resources
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online_Store.Cart.resources
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online_Store.Use_Coupon.resources
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online_Store.Buy.resources
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online_Store.Buy1.resources
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online_Store.Buy_UseCoupon_BuyerScreen.resources
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online_Store.Use_Coupon_BuyerScreen.resources
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online_Store.Buy_BuyerScreen.resources
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online_Store.AddRating.resources
+D:\my work\programig\C#\18\Online Store\obj\Debug\Online_Store.ProductDetails_BuyerScreen.resources

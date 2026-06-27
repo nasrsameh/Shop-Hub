@@ -1,0 +1,348 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\my work\\programig\\C#\\18\\Online Store\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|d:\\my work\\programig\\c#\\18\\online store\\productdetails_buyerscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|solutionrelative:productdetails_buyerscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|D:\\my work\\programig\\C#\\18\\Online Store\\productdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|solutionrelative:productdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|D:\\my work\\programig\\C#\\18\\Online Store\\addrating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|solutionrelative:addrating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|D:\\my work\\programig\\C#\\18\\Online Store\\addrating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|solutionrelative:addrating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|D:\\my work\\programig\\C#\\18\\Online Store\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|solutionrelative:cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|D:\\my work\\programig\\C#\\18\\Online Store\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|solutionrelative:cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|D:\\my work\\programig\\C#\\18\\Online Store\\productdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|solutionrelative:productdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|D:\\my work\\programig\\C#\\18\\Online Store\\accessdatalayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|solutionrelative:accessdatalayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|D:\\my work\\programig\\C#\\18\\Online Store\\businessdatalayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|solutionrelative:businessdatalayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|D:\\my work\\programig\\C#\\18\\Online Store\\addproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|solutionrelative:addproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|D:\\my work\\programig\\C#\\18\\Online Store\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|solutionrelative:form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|D:\\my work\\programig\\C#\\18\\Online Store\\addcoupon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|solutionrelative:addcoupon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|D:\\my work\\programig\\C#\\18\\Online Store\\addcoupon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|solutionrelative:addcoupon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|D:\\my work\\programig\\C#\\18\\Online Store\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|solutionrelative:form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|D:\\my work\\programig\\C#\\18\\Online Store\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|solutionrelative:form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|D:\\my work\\programig\\C#\\18\\Online Store\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|solutionrelative:form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|D:\\my work\\programig\\C#\\18\\Online Store\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|D:\\my work\\programig\\C#\\18\\Online Store\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|D:\\my work\\programig\\C#\\18\\Online Store\\productdetails_buyerscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|solutionrelative:productdetails_buyerscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|D:\\my work\\programig\\C#\\18\\Online Store\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|solutionrelative:form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|D:\\my work\\programig\\C#\\18\\Online Store\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49AB7515-6FE9-4994-AB04-92E81B686DB2}|Online Store.csproj|solutionrelative:form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Cart.cs [Design]",
+              "DocumentMoniker": "D:\\my work\\programig\\C#\\18\\Online Store\\Cart.cs",
+              "RelativeDocumentMoniker": "Cart.cs",
+              "ToolTip": "D:\\my work\\programig\\C#\\18\\Online Store\\Cart.cs [Design]",
+              "RelativeToolTip": "Cart.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T21:10:52.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AddProduct.cs",
+              "DocumentMoniker": "D:\\my work\\programig\\C#\\18\\Online Store\\AddProduct.cs",
+              "RelativeDocumentMoniker": "AddProduct.cs",
+              "ToolTip": "D:\\my work\\programig\\C#\\18\\Online Store\\AddProduct.cs",
+              "RelativeToolTip": "AddProduct.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAADwv2AAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T19:33:31.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "D:\\my work\\programig\\C#\\18\\Online Store\\Form3.cs",
+              "RelativeDocumentMoniker": "Form3.cs",
+              "ToolTip": "D:\\my work\\programig\\C#\\18\\Online Store\\Form3.cs",
+              "RelativeToolTip": "Form3.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAAAIMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T19:11:44.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddCoupon.cs",
+              "DocumentMoniker": "D:\\my work\\programig\\C#\\18\\Online Store\\AddCoupon.cs",
+              "RelativeDocumentMoniker": "AddCoupon.cs",
+              "ToolTip": "D:\\my work\\programig\\C#\\18\\Online Store\\AddCoupon.cs",
+              "RelativeToolTip": "AddCoupon.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAAFwAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T16:35:52.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AddCoupon.cs [Design]",
+              "DocumentMoniker": "D:\\my work\\programig\\C#\\18\\Online Store\\AddCoupon.cs",
+              "RelativeDocumentMoniker": "AddCoupon.cs",
+              "ToolTip": "D:\\my work\\programig\\C#\\18\\Online Store\\AddCoupon.cs [Design]",
+              "RelativeToolTip": "AddCoupon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T16:35:44.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\my work\\programig\\C#\\18\\Online Store\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\my work\\programig\\C#\\18\\Online Store\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAEkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T16:28:43.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\my work\\programig\\C#\\18\\Online Store\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\my work\\programig\\C#\\18\\Online Store\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T16:28:35.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductDetails.cs",
+              "DocumentMoniker": "D:\\my work\\programig\\C#\\18\\Online Store\\ProductDetails.cs",
+              "RelativeDocumentMoniker": "ProductDetails.cs",
+              "ToolTip": "D:\\my work\\programig\\C#\\18\\Online Store\\ProductDetails.cs",
+              "RelativeToolTip": "ProductDetails.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAAABEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T13:34:52.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddRating.cs",
+              "DocumentMoniker": "D:\\my work\\programig\\C#\\18\\Online Store\\AddRating.cs",
+              "RelativeDocumentMoniker": "AddRating.cs",
+              "ToolTip": "D:\\my work\\programig\\C#\\18\\Online Store\\AddRating.cs",
+              "RelativeToolTip": "AddRating.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAACsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T13:33:43.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "D:\\my work\\programig\\C#\\18\\Online Store\\Form2.cs",
+              "RelativeDocumentMoniker": "Form2.cs",
+              "ToolTip": "D:\\my work\\programig\\C#\\18\\Online Store\\Form2.cs",
+              "RelativeToolTip": "Form2.cs",
+              "ViewState": "AgIAALQAAAAAAAAAAAAAALwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T13:24:35.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "D:\\my work\\programig\\C#\\18\\Online Store\\Form2.cs",
+              "RelativeDocumentMoniker": "Form2.cs",
+              "ToolTip": "D:\\my work\\programig\\C#\\18\\Online Store\\Form2.cs [Design]",
+              "RelativeToolTip": "Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T13:24:30.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Form3.cs [Design]",
+              "DocumentMoniker": "D:\\my work\\programig\\C#\\18\\Online Store\\Form3.cs",
+              "RelativeDocumentMoniker": "Form3.cs",
+              "ToolTip": "D:\\my work\\programig\\C#\\18\\Online Store\\Form3.cs [Design]",
+              "RelativeToolTip": "Form3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T13:24:26.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "D:\\my work\\programig\\C#\\18\\Online Store\\Cart.cs",
+              "RelativeDocumentMoniker": "Cart.cs",
+              "ToolTip": "D:\\my work\\programig\\C#\\18\\Online Store\\Cart.cs",
+              "RelativeToolTip": "Cart.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA6wBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T13:21:17.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddRating.cs [Design]",
+              "DocumentMoniker": "D:\\my work\\programig\\C#\\18\\Online Store\\AddRating.cs",
+              "RelativeDocumentMoniker": "AddRating.cs",
+              "ToolTip": "D:\\my work\\programig\\C#\\18\\Online Store\\AddRating.cs [Design]",
+              "RelativeToolTip": "AddRating.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T13:14:23.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductDetails.cs [Design]",
+              "DocumentMoniker": "D:\\my work\\programig\\C#\\18\\Online Store\\ProductDetails.cs",
+              "RelativeDocumentMoniker": "ProductDetails.cs",
+              "ToolTip": "D:\\my work\\programig\\C#\\18\\Online Store\\ProductDetails.cs [Design]",
+              "RelativeToolTip": "ProductDetails.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T12:43:35.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductDetails_BuyerScreen.cs",
+              "DocumentMoniker": "D:\\my work\\programig\\C#\\18\\Online Store\\ProductDetails_BuyerScreen.cs",
+              "RelativeDocumentMoniker": "ProductDetails_BuyerScreen.cs",
+              "ToolTip": "D:\\my work\\programig\\C#\\18\\Online Store\\ProductDetails_BuyerScreen.cs",
+              "RelativeToolTip": "ProductDetails_BuyerScreen.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAACsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T12:43:21.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductDetails_BuyerScreen.cs [Design]",
+              "DocumentMoniker": "D:\\my work\\programig\\C#\\18\\Online Store\\ProductDetails_BuyerScreen.cs",
+              "RelativeDocumentMoniker": "ProductDetails_BuyerScreen.cs",
+              "ToolTip": "D:\\my work\\programig\\C#\\18\\Online Store\\ProductDetails_BuyerScreen.cs [Design]",
+              "RelativeToolTip": "ProductDetails_BuyerScreen.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T12:42:58.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Form4.cs",
+              "DocumentMoniker": "D:\\my work\\programig\\C#\\18\\Online Store\\Form4.cs",
+              "RelativeDocumentMoniker": "Form4.cs",
+              "ToolTip": "D:\\my work\\programig\\C#\\18\\Online Store\\Form4.cs",
+              "RelativeToolTip": "Form4.cs",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAQwNcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T12:37:44.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Form4.cs [Design]",
+              "DocumentMoniker": "D:\\my work\\programig\\C#\\18\\Online Store\\Form4.cs",
+              "RelativeDocumentMoniker": "Form4.cs",
+              "ToolTip": "D:\\my work\\programig\\C#\\18\\Online Store\\Form4.cs [Design]",
+              "RelativeToolTip": "Form4.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T09:25:31.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AccessDataLayer.cs",
+              "DocumentMoniker": "D:\\my work\\programig\\C#\\18\\Online Store\\AccessDataLayer.cs",
+              "RelativeDocumentMoniker": "AccessDataLayer.cs",
+              "ToolTip": "D:\\my work\\programig\\C#\\18\\Online Store\\AccessDataLayer.cs",
+              "RelativeToolTip": "AccessDataLayer.cs",
+              "ViewState": "AgIAAN0DAAAAAAAAAAAQwOADAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T12:21:51.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BusinessDataLayer.cs",
+              "DocumentMoniker": "D:\\my work\\programig\\C#\\18\\Online Store\\BusinessDataLayer.cs",
+              "RelativeDocumentMoniker": "BusinessDataLayer.cs",
+              "ToolTip": "D:\\my work\\programig\\C#\\18\\Online Store\\BusinessDataLayer.cs",
+              "RelativeToolTip": "BusinessDataLayer.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAAAJUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T12:21:16.515Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
